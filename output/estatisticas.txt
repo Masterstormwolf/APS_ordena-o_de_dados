@@ -1,0 +1,7 @@
+=== ESTATÍSTICAS DA ORDENAÇÃO ===
+
+Critério: DATA
+Total de registros: 227
+Comparações: 6095
+Trocas: 4539
+Tempo de execução: 0.009000 segundos
